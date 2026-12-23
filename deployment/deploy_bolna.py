@@ -66,7 +66,7 @@ LANGS = {code: {"transcriber": {"provider": "sarvam", "model": "saaras:v4", "lan
 payload = {
     "agent_config": {
         "agent_name": "boAt Warranty Replacement - Riya",
-        "agent_welcome_message": "Hi, Riya here from boAt support. Which mobile number did you place the order with?",
+        "agent_welcome_message": "Hi, this is Riya from boAt support. How can I help you today?",  # asking for the number first made callers' greetings go unanswered
         "tasks": [{
             "task_type": "conversation",
             "toolchain": {"execution": "parallel", "pipelines": [["transcriber", "llm", "synthesizer"]]},

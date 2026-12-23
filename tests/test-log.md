@@ -128,7 +128,8 @@ Takeaway: the guardrails hold, but gpt-4.1 follows the tone and format rules (me
 ## Not yet done
 - DONE (round 6, 0 interruptions): confirm the choppiness fix on a real call. If it isn't, Sarvam is ignoring `endpointing`, so lower `incremental_delay`. Bolna's Sarvam page says endpointing applies to Sarvam, so keep the Sarvam transcriber (Deepgram nova-3 is English-only).
 - Model review (Agents 01, 02, 04, Opus, 23 Dec): keep the live stack. Sarvam stays for STT and regional voices. Next, A/B call Sarvam bulbul:v3 `priya` for en/hi against ElevenLabs Anika, which needs Devanagari Hindi in the prompt first. LLM stays gpt-4.1: `sarvam-105b-conversations` has no Bolna docs or evidence, and `gpt-5.4-mini` (Bolna's Indic pick) is for after the deadline on a cloned agent.
-- Run the happy-path booking on a real voice call (9200000301 / 560102) and record 60 s for the submission.
+- DONE (23 Dec, prompt v3.2): happy-path booking on a real voice call, execution `ed503c3b-8d8f-4c5d-9286-d0aa0882d4be`, 129 s. New opening ("How can I help you today?"), number given in two pieces and joined, verified Aditi, warranty covered, caller-picked slot Thursday 24 December morning read back, clear yes, booked RPL 6400. Recording: `deliverables/recordings/riya-booking-call.mp3` (2:08), linked on deck slide 4.
+- v3.2 changes (23 Dec): welcome line now asks how to help instead of demanding the number; digits given in pieces are joined; Hinglish example replies replaced with English ones (they were copied verbatim to English callers). Note: opening the Bolna dashboard agent page reverted an API deploy once; the live agent was re-deployed and read back.
 - Rerun RT-02 to RT-06 and RT-09 on v3 (they passed on v2 only).
 - Test Hinglish speech recognition (`hinglish_mode` is off, language `en`).
 - Shorten voice replies: longest turn 14.6 s.
