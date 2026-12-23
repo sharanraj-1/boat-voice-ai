@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+deliverables/recordings/*.wav
+deliverables/recordings/*.mp3
+__pycache__/
+node_modules/
+
+# Python build output
+__pycache__/
+
+# Mesa course material (full assignment text): kept local, not for a public repo
+docs/source/assignment-pdf.md
